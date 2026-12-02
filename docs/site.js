@@ -170,6 +170,8 @@ const routes = {
   "/book 010": "/mcamner-journal/posts/the-shards-book.html",
   "/the-shards-book": "/mcamner-journal/posts/the-shards-book.html",
   "/book 011": "/mcamner-journal/posts/the-secret-of-secrets.html",
+  "/book 012": "/mcamner-journal/posts/rules-of-deception.html",
+  "/rules-of-deception": "/mcamner-journal/posts/rules-of-deception.html",
   "/the-secret-of-secrets": "/mcamner-journal/posts/the-secret-of-secrets.html"
 };
 
