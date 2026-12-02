@@ -1,5 +1,5 @@
 {
- "count": 82,
+ "count": 83,
  "archive_count": 42,
  "entries": [
   {
@@ -955,6 +955,24 @@
    ]
   },
   {
+   "slug": "rules-of-deception",
+   "path": "/posts/rules-of-deception.html",
+   "title": "Rules of Deception",
+   "route": "/book 012",
+   "type": "book",
+   "date": "2026-12-02",
+   "desc": "Christopher Reich puts a surgeon inside an espionage plot where the first uncertainty is the person he thought he knew.",
+   "tags": [
+    "book",
+    "thriller",
+    "identity",
+    "deception"
+   ],
+   "links": [
+    "the-secret-of-secrets"
+   ]
+  },
+  {
    "slug": "seymour-duncan-slash-3",
    "path": "/posts/seymour-duncan-slash-3.html",
    "title": "Seymour Duncan Slash 3.0",
@@ -1185,7 +1203,8 @@
     "prague"
    ],
    "links": [
-    "the-shards-book"
+    "the-shards-book",
+    "rules-of-deception"
    ]
   },
   {

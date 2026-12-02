@@ -5,8 +5,16 @@
     <link>https://mcamner.github.io/mcamner-journal/</link>
     <description>Films, books, music, objects, systems, and culture by Mattias Camner.</description>
     <language>en</language>
-    <lastBuildDate>Fri, 20 Nov 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://mcamner.github.io/mcamner-journal/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Rules of Deception</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/rules-of-deception.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/rules-of-deception.html</guid>
+      <description>Christopher Reich puts a surgeon inside an espionage plot where the first uncertainty is the person he thought he knew.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>a memory you can measure</title>
       <link>https://mcamner.github.io/mcamner-journal/posts/mq-ai-memory.html</link>
@@ -156,14 +164,6 @@
       <link>https://mcamner.github.io/mcamner-journal/posts/excalidraw-ai-proxy.html</link>
       <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/excalidraw-ai-proxy.html</guid>
       <description>A note on building an Excalidraw AI proxy: turning a local diagram tool into a structured interface for prompts, models, and commands.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CodeGraph</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/codegraph.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/codegraph.html</guid>
-      <description>A note on CodeGraph, local source intelligence, and why it works best as a bounded hint inside the MQ stack rather than as a replacement for verification.</description>
       <dc:creator>Mattias Camner</dc:creator>
       <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
     </item>

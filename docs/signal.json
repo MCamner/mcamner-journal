@@ -1,6 +1,6 @@
 {
-  "total": 124,
-  "last": "journal",
+  "total": 125,
+  "last": "catalogue",
   "nodes": [
     {
       "id": 1,
@@ -14,9 +14,9 @@
       "id": 2,
       "path": "/catalogue",
       "label": "culture index",
-      "count": 32,
-      "last": "2026-10-19",
-      "latest": "The Secret of Secrets"
+      "count": 33,
+      "last": "2026-12-02",
+      "latest": "Rules of Deception"
     },
     {
       "id": 3,
@@ -30,9 +30,9 @@
       "id": 4,
       "path": "/books",
       "label": "reading index",
-      "count": 11,
-      "last": "2026-10-19",
-      "latest": "The Secret of Secrets"
+      "count": 12,
+      "last": "2026-12-02",
+      "latest": "Rules of Deception"
     },
     {
       "id": 5,
