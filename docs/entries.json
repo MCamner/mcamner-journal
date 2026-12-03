@@ -1,5 +1,5 @@
 {
- "count": 83,
+ "count": 84,
  "archive_count": 42,
  "entries": [
   {
@@ -1055,7 +1055,8 @@
     "responsibility"
    ],
    "links": [
-    "le-samourai"
+    "le-samourai",
+    "wild-horse-nine"
    ]
   },
   {
@@ -1375,6 +1376,24 @@
     "slow-horses",
     "fallout",
     "dope-thief"
+   ]
+  },
+  {
+   "slug": "wild-horse-nine",
+   "path": "/posts/wild-horse-nine.html",
+   "title": "Wild Horse Nine",
+   "route": "/film 010",
+   "type": "film",
+   "date": "2026-12-03",
+   "desc": "A premise note on Martin McDonagh’s Wild Horse Nine: CIA partners on Easter Island, political violence, and the distance between an assignment and its consequences.",
+   "tags": [
+    "film",
+    "espionage",
+    "guilt",
+    "isolation"
+   ],
+   "links": [
+    "spider-man-brand-new-day"
    ]
   },
   {

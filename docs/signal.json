@@ -1,5 +1,5 @@
 {
-  "total": 125,
+  "total": 126,
   "last": "catalogue",
   "nodes": [
     {
@@ -14,17 +14,17 @@
       "id": 2,
       "path": "/catalogue",
       "label": "culture index",
-      "count": 33,
-      "last": "2026-12-02",
-      "latest": "Rules of Deception"
+      "count": 34,
+      "last": "2026-12-03",
+      "latest": "Wild Horse Nine"
     },
     {
       "id": 3,
       "path": "/films",
       "label": "cinema signals",
-      "count": 17,
-      "last": "2026-09-02",
-      "latest": "Spider-Man: Brand New Day"
+      "count": 18,
+      "last": "2026-12-03",
+      "latest": "Wild Horse Nine"
     },
     {
       "id": 4,
