@@ -31,6 +31,8 @@ const routes = {
   "/gibson-les-paul-custom": "/mcamner-journal/posts/gibson-les-paul-custom.html",
   "/object 013": "/mcamner-journal/posts/seymour-duncan-slash-3.html",
   "/seymour-duncan-slash-3": "/mcamner-journal/posts/seymour-duncan-slash-3.html",
+  "/object 014": "/mcamner-journal/posts/spark-neo.html",
+  "/spark-neo": "/mcamner-journal/posts/spark-neo.html",
   "/contact": "mailto:mattias.camner@gmail.com",
   "/instagram": "https://www.instagram.com/mattias.camner/",
   "/linkedin": "https://www.linkedin.com/in/mattias-camner-75958022",
