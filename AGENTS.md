@@ -54,3 +54,17 @@ For broader MQ operating rules, orchestration, memory, and internal working cont
 ## Decision rule
 
 If a piece of context is useful mainly for operating the MQ stack rather than maintaining this public site, it does not belong here.
+
+## Checks
+
+The site has no test suite. CI (`.github/workflows/static-site-checks.yml`)
+runs these scripts; run them from the repo root before reporting work done:
+
+```bash
+python3 tools/check_routes.py
+python3 tools/check_feed_sitemap.py
+python3 tools/check_entries.py
+```
+
+CI also checks inline that required pages exist, that no page loads an
+external script, and that internal post links and `site.js` routes resolve.
