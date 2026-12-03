@@ -1,5 +1,5 @@
 {
-  "total": 126,
+  "total": 127,
   "last": "catalogue",
   "nodes": [
     {
@@ -38,9 +38,9 @@
       "id": 5,
       "path": "/objects",
       "label": "material notes",
-      "count": 13,
-      "last": "2026-09-03",
-      "latest": "Seymour Duncan Slash 3.0"
+      "count": 14,
+      "last": "2026-12-03",
+      "latest": "Positive Grid Spark NEO"
     },
     {
       "id": 6,

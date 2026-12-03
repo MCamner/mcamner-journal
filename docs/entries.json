@@ -1,5 +1,5 @@
 {
- "count": 84,
+ "count": 85,
  "archive_count": 42,
  "entries": [
   {
@@ -986,7 +986,8 @@
     "zebra"
    ],
    "links": [
-    "gibson-les-paul-custom"
+    "gibson-les-paul-custom",
+    "spark-neo"
    ]
   },
   {
@@ -1037,6 +1038,24 @@
    "links": [
     "stiletto",
     "camaro-1967"
+   ]
+  },
+  {
+   "slug": "spark-neo",
+   "path": "/posts/spark-neo.html",
+   "title": "Positive Grid Spark NEO",
+   "route": "/object 014",
+   "type": "object",
+   "date": "2026-12-03",
+   "desc": "Positive Grid Spark NEO is a note on wireless guitar headphones with the amplifier built in — a full rig that fits around your neck, and more fun than it has any right to be.",
+   "tags": [
+    "wireless",
+    "headphones",
+    "practice"
+   ],
+   "links": [
+    "seymour-duncan-slash-3",
+    "fender-stratocaster"
    ]
   },
   {

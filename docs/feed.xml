@@ -16,6 +16,14 @@
       <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
     </item>
     <item>
+      <title>Positive Grid Spark NEO</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/spark-neo.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/spark-neo.html</guid>
+      <description>Positive Grid Spark NEO is a note on wireless guitar headphones with the amplifier built in — a full rig that fits around your neck, and more fun than it has any right to be.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>Rules of Deception</title>
       <link>https://mcamner.github.io/mcamner-journal/posts/rules-of-deception.html</link>
       <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/rules-of-deception.html</guid>
@@ -158,14 +166,6 @@
       <description>A note on the Ollama integration in mq-agent — named model profiles, a read-only command surface, and why the local model is treated as a component rather than the center of the system.</description>
       <dc:creator>Mattias Camner</dc:creator>
       <pubDate>Sun, 19 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>the learn loop</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/learn-loop.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/learn-loop.html</guid>
-      <description>A note on making learning in local AI workflows deliberate, inspectable, and durable instead of accidental memory.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
