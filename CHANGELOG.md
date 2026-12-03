@@ -8,12 +8,18 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- `docs/knowledge/design-language.md` matches the CSS again: blue gradient
+  background (not `#0d0d0d`), `--white #f7f3ed`, `--muted #9f9789`, and the
+  `.terminal` wrapper width
 - `/find` searches titles, tags and descriptions from `entries.json`, ignoring
   case and accents; it falls back to route and slug matching when the index is
   unreachable
 
 ### Added
 
+- `DESIGN.md`: the journal's design system for agents — tokens, typography,
+  components, page skeleton, depth, do's and don'ts, breakpoints and prompts,
+  taken from `docs/style.css`; `design-system-maintainer` reads it first
 - Command surface: `/ls`, `/find`, `/latest`, `/next`, `/prev`,
   `/random <type>`, `/whoami`, `/uptime`, `/history`, `/mute`, `/unmute`,
   `/sudo`

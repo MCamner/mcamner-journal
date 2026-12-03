@@ -8,16 +8,18 @@ Terminal-inspired. Fast scanning. High contrast. No decoration for its own sake.
 
 ## Color palette
 
-Three signal colors plus background:
+Two signal colors on a blue gradient. Values live in `:root` in `docs/style.css`;
+`DESIGN.md` §2 is the full reference.
 
-| Variable      | Value       | Role                              |
-|---------------|-------------|-----------------------------------|
-| `--orange`    | `#e57b4f`   | Primary accent, headings, borders |
-| `--green`     | `#59a14f`   | Secondary accent, Black Iris      |
-| `--blue`      | `#0d438f`   | Tertiary, robot eyes, depth       |
-| `--white`     | `#f0ede6`   | Body text                         |
-| `--muted`     | `#8a8a8a`   | Secondary text, metadata          |
-| Background    | `#0d0d0d`   | Near-black base                   |
+| Variable      | Value       | Role                                        |
+|---------------|-------------|---------------------------------------------|
+| `--orange`    | `#e57b4f`   | Primary accent, headings, borders           |
+| `--green`     | `#59a14f`   | Secondary accent, hover, focus, Black Iris  |
+| `--blue`      | `#2f69c7`   | Background gradient top                     |
+| `--blue-dark` | `#0d438f`   | Background gradient bottom, robot eyes      |
+| `--white`     | `#f7f3ed`   | Body text                                   |
+| `--muted`     | `#9f9789`   | Secondary text, metadata                    |
+| Background    | gradient    | `--blue` → `--blue-dark`, top to bottom     |
 
 ---
 
@@ -95,6 +97,6 @@ Used at bottom of post pages and in boot-box asides.
 
 ## Spacing
 
-- Main container max-width: `920px` prose, wider for grids
+- Page wrapper `.terminal`: `min(94vw, 1500px)`; prose paragraphs max `920px`
 - Consistent `28px 0` margin on post boxes
 - Section padding: `30px 40px` on post boxes
