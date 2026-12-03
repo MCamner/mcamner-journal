@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+@AGENTS.md
+
 ## Repository role
 
 `mcamner-journal` is a public-facing repository for a personal site and
