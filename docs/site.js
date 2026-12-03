@@ -162,6 +162,8 @@ const routes = {
   "/cape-fear": "/mcamner-journal/posts/cape-fear.html",
   "/film 008": "/mcamner-journal/posts/le-samourai.html",
   "/le-samourai": "/mcamner-journal/posts/le-samourai.html",
+  "/film 010": "/mcamner-journal/posts/wild-horse-nine.html",
+  "/wild-horse-nine": "/mcamner-journal/posts/wild-horse-nine.html",
   "/film 009": "/mcamner-journal/posts/spider-man-brand-new-day.html",
   "/spider-man-brand-new-day": "/mcamner-journal/posts/spider-man-brand-new-day.html",
   "/brand-new-day": "/mcamner-journal/posts/spider-man-brand-new-day.html",
