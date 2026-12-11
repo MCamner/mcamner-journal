@@ -60,6 +60,7 @@ const routes = {
   "/the-conversation": "/mcamner-journal/posts/the-conversation.html",
   "/series 001": "/mcamner-journal/posts/slow-horses.html",
   "/series 002": "/mcamner-journal/posts/fallout.html",
+  "/series 009": "/mcamner-journal/posts/neuromancer.html",
   "/series 003": "/mcamner-journal/posts/white-lotus.html",
   "/series 004": "/mcamner-journal/posts/dope-thief.html",
   "/series 005": "/mcamner-journal/posts/spider-noir.html",

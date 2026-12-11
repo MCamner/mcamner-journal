@@ -8,6 +8,14 @@
     <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://mcamner.github.io/mcamner-journal/feed.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Neuromancer – har verkligheten hunnit ikapp cyberpunken?</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/neuromancer.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/neuromancer.html</guid>
+      <description>Inför Neuromancer: om AI, företagsmakt och vem som får bestämma när tekniken finns överallt.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
       <title>mq-tab — Guitar Pro tabs in the browser</title>
       <link>https://mcamner.github.io/mcamner-journal/posts/mq-tab.html</link>
       <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/mq-tab.html</guid>
@@ -158,14 +166,6 @@
       <description>A note on mq-ums, governed command paths, and why a working API function is not yet a working operational system.</description>
       <dc:creator>Mattias Camner</dc:creator>
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>false green</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/false-green.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/false-green.html</guid>
-      <description>A note on checks that pass while the thing they were meant to protect is broken — and why a green light that measures the wrong thing is worse than no light at all.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

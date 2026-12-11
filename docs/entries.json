@@ -1,5 +1,5 @@
 {
- "count": 86,
+ "count": 87,
  "archive_count": 42,
  "entries": [
   {
@@ -812,6 +812,27 @@
    "desc": "MQ Mirror is a note on seeing the command behind the interface and translating between GUI actions and terminal equivalents.",
    "tags": [],
    "links": []
+  },
+  {
+   "slug": "neuromancer",
+   "path": "/posts/neuromancer.html",
+   "title": "Neuromancer – har verkligheten hunnit ikapp cyberpunken?",
+   "route": "/series 009",
+   "type": "series",
+   "date": "2026-12-11",
+   "desc": "Inför Neuromancer: om AI, företagsmakt och vem som får bestämma när tekniken finns överallt.",
+   "tags": [
+    "series",
+    "cyberpunk",
+    "ai",
+    "power",
+    "adaptation"
+   ],
+   "links": [
+    "slow-horses",
+    "fallout",
+    "dope-thief"
+   ]
   },
   {
    "slug": "ollama-runtime",
