@@ -7,6 +7,8 @@
 })();
 
 const routes = {
+  "/note 038": "/mcamner-journal/posts/mq-tab.html",
+  "/mq-tab": "/mcamner-journal/posts/mq-tab.html",
   "/home": "/mcamner-journal/index.html",
   "/journal": "/mcamner-journal/journal.html",
   "/films": "/mcamner-journal/films.html",

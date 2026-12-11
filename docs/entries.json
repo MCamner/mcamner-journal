@@ -1,5 +1,5 @@
 {
- "count": 85,
+ "count": 86,
  "archive_count": 42,
  "entries": [
   {
@@ -776,6 +776,19 @@
    "tags": [],
    "links": [
     "command-surface"
+   ]
+  },
+  {
+   "slug": "mq-tab",
+   "path": "/posts/mq-tab.html",
+   "title": "mq-tab — Guitar Pro tabs in the browser",
+   "route": "/note 038",
+   "type": "note",
+   "date": "2026-12-11",
+   "desc": "My latest app reads and plays Guitar Pro files in the browser, with tablature, track controls and loops for practising a passage.",
+   "tags": [],
+   "links": [
+    "guitar-pro-8"
    ]
   },
   {
