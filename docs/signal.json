@@ -1,5 +1,5 @@
 {
-  "total": 128,
+  "total": 129,
   "last": "journal",
   "nodes": [
     {
@@ -14,9 +14,9 @@
       "id": 2,
       "path": "/catalogue",
       "label": "culture index",
-      "count": 34,
-      "last": "2026-12-03",
-      "latest": "Wild Horse Nine"
+      "count": 35,
+      "last": "2026-12-11",
+      "latest": "Neuromancer"
     },
     {
       "id": 3,
