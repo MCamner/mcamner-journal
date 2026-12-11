@@ -1,14 +1,14 @@
 {
-  "total": 127,
-  "last": "catalogue",
+  "total": 128,
+  "last": "journal",
   "nodes": [
     {
       "id": 1,
       "path": "/journal",
       "label": "notes + systems",
-      "count": 37,
-      "last": "2026-11-20",
-      "latest": "a memory you can measure"
+      "count": 38,
+      "last": "2026-12-11",
+      "latest": "mq-tab"
     },
     {
       "id": 2,

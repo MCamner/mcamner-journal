@@ -5,8 +5,16 @@
     <link>https://mcamner.github.io/mcamner-journal/</link>
     <description>Films, books, music, objects, systems, and culture by Mattias Camner.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://mcamner.github.io/mcamner-journal/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>mq-tab — Guitar Pro tabs in the browser</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/mq-tab.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/mq-tab.html</guid>
+      <description>My latest app reads and plays Guitar Pro files in the browser, with tablature, track controls and loops for practising a passage.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>Wild Horse Nine</title>
       <link>https://mcamner.github.io/mcamner-journal/posts/wild-horse-nine.html</link>
@@ -158,14 +166,6 @@
       <description>A note on checks that pass while the thing they were meant to protect is broken — and why a green light that measures the wrong thing is worse than no light at all.</description>
       <dc:creator>Mattias Camner</dc:creator>
       <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>the local model runtime</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/ollama-runtime.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/ollama-runtime.html</guid>
-      <description>A note on the Ollama integration in mq-agent — named model profiles, a read-only command surface, and why the local model is treated as a component rather than the center of the system.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Sun, 19 Jul 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

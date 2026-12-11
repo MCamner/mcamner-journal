@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>mq-tab — Guitar Pro tabs in the browser | McAmner Journal</title>
+  <meta name="description" content="My latest app reads and plays Guitar Pro files in the browser, with tablature, track controls and loops for practising a passage.">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://mcamner.github.io/mcamner-journal/posts/mq-tab.html">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://mcamner.github.io/mcamner-journal/posts/mq-tab.html">
+  <meta property="og:title" content="mq-tab — Guitar Pro tabs in the browser | McAmner Journal">
+  <meta property="og:description" content="My latest app reads and plays Guitar Pro files in the browser, with tablature, track controls and loops for practising a passage.">
+  <meta name="twitter:card" content="summary">
+  <meta property="og:site_name" content="McAmner Journal">
+  <meta property="og:image" content="https://mcamner.github.io/mcamner-journal/assets/social-preview.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="McAmner Journal social preview">
+  <meta name="twitter:title" content="mq-tab — Guitar Pro tabs in the browser | McAmner Journal">
+  <meta name="twitter:description" content="My latest app reads and plays Guitar Pro files in the browser, with tablature, track controls and loops for practising a passage.">
+  <meta name="twitter:image" content="https://mcamner.github.io/mcamner-journal/assets/social-preview.png">
+  <meta name="twitter:image:alt" content="McAmner Journal social preview">
+
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BlogPosting",
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://mcamner.github.io/mcamner-journal/posts/mq-tab.html"
+  },
+  "headline": "mq-tab \u2014 Guitar Pro tabs in the browser",
+  "description": "My latest app reads and plays Guitar Pro files in the browser, with tablature, track controls and loops for practising a passage.",
+  "image": "https://mcamner.github.io/mcamner-journal/assets/social-preview.png",
+  "author": {
+    "@type": "Person",
+    "name": "Mattias Camner",
+    "url": "https://mcamner.github.io/mcamner-journal/about.html"
+  },
+  "publisher": {
+    "@type": "Person",
+    "name": "Mattias Camner",
+    "url": "https://mcamner.github.io/mcamner-journal/about.html"
+  },
+  "inLanguage": "en",
+  "dateModified": "2026-12-11",
+  "datePublished": "2026-12-11"
+}
+</script>
+<link rel="alternate" type="application/rss+xml" title="McAmner Journal RSS" href="https://mcamner.github.io/mcamner-journal/feed.xml">
+</head>
+
+<body>
+<main class="terminal post-terminal">
+<fieldset class="boot-box">
+<legend class="boot-title">McAmner Journal <span>note</span></legend>
+<div class="about-grid">
+<section>
+<h1>mq-tab</h1>
+<p>Guitar Pro tabs in the browser.</p>
+<p>Open a file, choose a track, press play.</p>
+</section>
+<aside class="tips">
+<h2>Recent activity</h2>
+<p>&gt; opened /note 038</p>
+<p>&gt; post loaded</p>
+<p>&gt; reading mode</p>
+</aside>
+</div>
+</fieldset>
+<form class="prompt" id="commandBar">
+<span>&gt;</span>
+<input id="commandInput" type="text" placeholder="/journal" autocomplete="off" aria-label="Command input">
+</form>
+<article class="post-box">
+<h2>&gt;&gt; read it, hear it, play it</h2>
+<p>My latest app is mq-tab, a small browser-based reader and player for Guitar Pro files.
+Open a GP4 file and it displays the score and tablature. Press play and a cursor
+follows the music, with automatic scrolling to keep the current passage in view.</p>
+<p>The basic interaction is direct: choose a file or drag it onto the page,
+select a track, and listen. Alongside GP4, the reader supports GP3, GP5, GPX,
+Guitar Pro 7/8 files and MusicXML.</p>
+<h2>&gt;&gt; one passage at a time</h2>
+<p>The track list lets you choose which instrument to display. Mute and solo
+controls help isolate a part or silence the part you want to play yourself.</p>
+<p>For a difficult passage, slow the tempo down, drag across the score to select
+a range, and turn on loop. Tempo runs from 25 to 150 percent. A metronome and
+count-in are there when you need a clearer pulse before joining in.</p>
+<p>Space starts and pauses playback. Escape stops it. L toggles the loop,
+M toggles the metronome, and the plus and minus keys adjust zoom.
+The controls stay close to the thing you are working on: the music.</p>
+<h2>&gt;&gt; choose how to read</h2>
+<p>You can show notation and tablature together, tablature alone, or notation
+alone. Page and horizontal layouts are available, with zoom from 50 to 200
+percent. That gives the same file a few useful forms, depending on whether
+you are following the notes or finding your way around the fretboard.</p>
+<h2>&gt;&gt; the engine underneath</h2>
+<p><a href="https://alphatab.net">alphaTab</a> handles file parsing, notation
+rendering and audio synthesis. mq-tab is the interface around that engine:
+track selection, playback controls and the view you use while practising.</p>
+<p>Playback uses alphaTab’s General MIDI soundfont. It does not use Guitar Pro’s
+own sound banks or RSE audio. The current app reads and plays files;
+score editing and saving are outside its scope.</p>
+<p>The page itself is static and needs to be served over HTTP, since browsers
+block the audio worker when opened directly as a local file. It also needs a
+network connection to load alphaTab, the Bravura music font and the SONiVOX
+soundfont from the CDN.</p>
+<p>For this version, the useful sequence is short: open the tab, find the part,
+slow it down if necessary, and play it again.</p>
+</article>
+<section class="journal-box">
+<h2>&gt;&gt; post commands</h2>
+<ul>
+<li><a href="guitar-pro-8.html">/note 014</a><span>-- Guitar Pro 8</span></li>
+<li><a href="../journal.html">/journal</a><span>-- return to entries</span></li>
+<li><a href="../index.html">/home</a><span>-- return to dashboard</span></li>
+</ul>
+</section>
+<footer class="status">
+<span>? for shortcuts</span>
+<span>note loaded · <strong>reading mode</strong></span>
+</footer>
+</main>
+<script src="../site.js"></script>
+</body>
+</html>
