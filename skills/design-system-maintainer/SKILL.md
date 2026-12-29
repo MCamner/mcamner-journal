@@ -9,6 +9,7 @@ Use this skill to preserve the journal's visual identity.
 
 ## Core Files
 
+- `DESIGN.md` — read first; tokens, components, layout and do's/don'ts
 - `docs/style.css`
 - `style.css` at repo root, if mirrored or legacy styles are involved
 - `docs/index.html`
@@ -40,6 +41,8 @@ It should not feel like:
 
 ## CSS Rules
 
+- Follow `DESIGN.md`. If you change a token or a component, update
+  `DESIGN.md` in the same change.
 - Prefer existing CSS variables.
 - Keep monospace as the primary type voice.
 - Keep boxes and grid structure consistent.

@@ -1,46 +1,46 @@
 {
-  "total": 121,
-  "last": "catalogue",
+  "total": 129,
+  "last": "journal",
   "nodes": [
     {
       "id": 1,
       "path": "/journal",
       "label": "notes + systems",
-      "count": 34,
-      "last": "2026-09-18",
-      "latest": "skills belong in the repository"
+      "count": 38,
+      "last": "2026-12-11",
+      "latest": "mq-tab"
     },
     {
       "id": 2,
       "path": "/catalogue",
       "label": "culture index",
-      "count": 32,
-      "last": "2026-10-19",
-      "latest": "The Secret of Secrets"
+      "count": 35,
+      "last": "2026-12-11",
+      "latest": "Neuromancer"
     },
     {
       "id": 3,
       "path": "/films",
       "label": "cinema signals",
-      "count": 17,
-      "last": "2026-09-02",
-      "latest": "Spider-Man: Brand New Day"
+      "count": 18,
+      "last": "2026-12-03",
+      "latest": "Wild Horse Nine"
     },
     {
       "id": 4,
       "path": "/books",
       "label": "reading index",
-      "count": 11,
-      "last": "2026-10-19",
-      "latest": "The Secret of Secrets"
+      "count": 12,
+      "last": "2026-12-02",
+      "latest": "Rules of Deception"
     },
     {
       "id": 5,
       "path": "/objects",
       "label": "material notes",
-      "count": 13,
-      "last": "2026-09-03",
-      "latest": "Seymour Duncan Slash 3.0"
+      "count": 14,
+      "last": "2026-12-03",
+      "latest": "Positive Grid Spark NEO"
     },
     {
       "id": 6,

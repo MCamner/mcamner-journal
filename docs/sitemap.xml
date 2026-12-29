@@ -41,6 +41,11 @@
     <priority>0.8</priority>
   </url>
   <url>
+    <loc>https://mcamner.github.io/mcamner-journal/posts/ai-trend-lines.html</loc>
+    <lastmod>2026-10-28</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mcamner.github.io/mcamner-journal/posts/arkangel.html</loc>
     <lastmod>2026-05-01</lastmod>
     <priority>0.7</priority>
@@ -251,6 +256,16 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mcamner.github.io/mcamner-journal/posts/mq-ai-memory.html</loc>
+    <lastmod>2026-11-20</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mcamner.github.io/mcamner-journal/posts/mq-ascii.html</loc>
+    <lastmod>2026-11-03</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mcamner.github.io/mcamner-journal/posts/mq-hal.html</loc>
     <lastmod>2026-06-02</lastmod>
     <priority>0.7</priority>
@@ -261,6 +276,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mcamner.github.io/mcamner-journal/posts/mq-tab.html</loc>
+    <lastmod>2026-12-11</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mcamner.github.io/mcamner-journal/posts/mqlaunch.html</loc>
     <lastmod>2026-04-27</lastmod>
     <priority>0.7</priority>
@@ -268,6 +288,11 @@
   <url>
     <loc>https://mcamner.github.io/mcamner-journal/posts/mqmirror.html</loc>
     <lastmod>2026-04-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mcamner.github.io/mcamner-journal/posts/neuromancer.html</loc>
+    <lastmod>2026-12-11</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -316,6 +341,11 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://mcamner.github.io/mcamner-journal/posts/rules-of-deception.html</loc>
+    <lastmod>2026-12-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://mcamner.github.io/mcamner-journal/posts/seymour-duncan-slash-3.html</loc>
     <lastmod>2026-09-03</lastmod>
     <priority>0.7</priority>
@@ -333,6 +363,11 @@
   <url>
     <loc>https://mcamner.github.io/mcamner-journal/posts/sony-tcd5m.html</loc>
     <lastmod>2026-05-02</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mcamner.github.io/mcamner-journal/posts/spark-neo.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>
@@ -423,6 +458,11 @@
   <url>
     <loc>https://mcamner.github.io/mcamner-journal/posts/white-lotus.html</loc>
     <lastmod>2026-04-27</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://mcamner.github.io/mcamner-journal/posts/wild-horse-nine.html</loc>
+    <lastmod>2026-12-03</lastmod>
     <priority>0.7</priority>
   </url>
   <url>

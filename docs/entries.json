@@ -1,7 +1,21 @@
 {
- "count": 79,
+ "count": 87,
  "archive_count": 42,
  "entries": [
+  {
+   "slug": "ai-trend-lines",
+   "path": "/posts/ai-trend-lines.html",
+   "title": "trend lines",
+   "route": "/note 035",
+   "type": "note",
+   "date": "2026-10-28",
+   "desc": "A note on where AI is moving: from conversation to loops, from model size to context, and from generation to verification.",
+   "tags": [],
+   "links": [
+    "skills-belong-in-the-repository",
+    "mq-ascii"
+   ]
+  },
   {
    "slug": "arkangel",
    "path": "/posts/arkangel.html",
@@ -708,6 +722,36 @@
    ]
   },
   {
+   "slug": "mq-ai-memory",
+   "path": "/posts/mq-ai-memory.html",
+   "title": "a memory you can measure",
+   "route": "/note 037",
+   "type": "note",
+   "date": "2026-11-20",
+   "desc": "A note on giving MQ-AI, a local assistant, a memory made of approved notes, a relevance gate, and a test that shows when retrieval gets worse.",
+   "tags": [],
+   "links": [
+    "learn-loop",
+    "local-is-a-boundary",
+    "mq-ascii"
+   ]
+  },
+  {
+   "slug": "mq-ascii",
+   "path": "/posts/mq-ascii.html",
+   "title": "mq-ascii",
+   "route": "/note 036",
+   "type": "note",
+   "date": "2026-11-03",
+   "desc": "A note on MQ-ASCII, a browser tool that turns an image into characters and shows how every cell was computed.",
+   "tags": [],
+   "links": [
+    "coolthing",
+    "ai-trend-lines",
+    "mq-ai-memory"
+   ]
+  },
+  {
    "slug": "mq-hal",
    "path": "/posts/mq-hal.html",
    "title": "mq-hal",
@@ -735,6 +779,19 @@
    ]
   },
   {
+   "slug": "mq-tab",
+   "path": "/posts/mq-tab.html",
+   "title": "mq-tab — Guitar Pro tabs in the browser",
+   "route": "/note 038",
+   "type": "note",
+   "date": "2026-12-11",
+   "desc": "My latest app reads and plays Guitar Pro files in the browser, with tablature, track controls and loops for practising a passage.",
+   "tags": [],
+   "links": [
+    "guitar-pro-8"
+   ]
+  },
+  {
    "slug": "mqlaunch",
    "path": "/posts/mqlaunch.html",
    "title": "mqlaunch",
@@ -755,6 +812,27 @@
    "desc": "MQ Mirror is a note on seeing the command behind the interface and translating between GUI actions and terminal equivalents.",
    "tags": [],
    "links": []
+  },
+  {
+   "slug": "neuromancer",
+   "path": "/posts/neuromancer.html",
+   "title": "Neuromancer – har verkligheten hunnit ikapp cyberpunken?",
+   "route": "/series 009",
+   "type": "series",
+   "date": "2026-12-11",
+   "desc": "Inför Neuromancer: om AI, företagsmakt och vem som får bestämma när tekniken finns överallt.",
+   "tags": [
+    "series",
+    "cyberpunk",
+    "ai",
+    "power",
+    "adaptation"
+   ],
+   "links": [
+    "slow-horses",
+    "fallout",
+    "dope-thief"
+   ]
   },
   {
    "slug": "ollama-runtime",
@@ -911,6 +989,24 @@
    ]
   },
   {
+   "slug": "rules-of-deception",
+   "path": "/posts/rules-of-deception.html",
+   "title": "Rules of Deception",
+   "route": "/book 012",
+   "type": "book",
+   "date": "2026-12-02",
+   "desc": "Christopher Reich puts a surgeon inside an espionage plot where the first uncertainty is the person he thought he knew.",
+   "tags": [
+    "book",
+    "thriller",
+    "identity",
+    "deception"
+   ],
+   "links": [
+    "the-secret-of-secrets"
+   ]
+  },
+  {
    "slug": "seymour-duncan-slash-3",
    "path": "/posts/seymour-duncan-slash-3.html",
    "title": "Seymour Duncan Slash 3.0",
@@ -924,7 +1020,8 @@
     "zebra"
    ],
    "links": [
-    "gibson-les-paul-custom"
+    "gibson-les-paul-custom",
+    "spark-neo"
    ]
   },
   {
@@ -937,7 +1034,8 @@
    "desc": "A note on repository-owned skills for coding agents, and how shared instructions turn GitHub and the editor into one continuous working surface.",
    "tags": [],
    "links": [
-    "powershell-on-macos"
+    "powershell-on-macos",
+    "ai-trend-lines"
    ]
   },
   {
@@ -977,6 +1075,24 @@
    ]
   },
   {
+   "slug": "spark-neo",
+   "path": "/posts/spark-neo.html",
+   "title": "Positive Grid Spark NEO",
+   "route": "/object 014",
+   "type": "object",
+   "date": "2026-12-03",
+   "desc": "Positive Grid Spark NEO is a note on wireless guitar headphones with the amplifier built in — a full rig that fits around your neck, and more fun than it has any right to be.",
+   "tags": [
+    "wireless",
+    "headphones",
+    "practice"
+   ],
+   "links": [
+    "seymour-duncan-slash-3",
+    "fender-stratocaster"
+   ]
+  },
+  {
    "slug": "spider-man-brand-new-day",
    "path": "/posts/spider-man-brand-new-day.html",
    "title": "Spider-Man: Brand New Day",
@@ -992,7 +1108,8 @@
     "responsibility"
    ],
    "links": [
-    "le-samourai"
+    "le-samourai",
+    "wild-horse-nine"
    ]
   },
   {
@@ -1140,7 +1257,8 @@
     "prague"
    ],
    "links": [
-    "the-shards-book"
+    "the-shards-book",
+    "rules-of-deception"
    ]
   },
   {
@@ -1311,6 +1429,24 @@
     "slow-horses",
     "fallout",
     "dope-thief"
+   ]
+  },
+  {
+   "slug": "wild-horse-nine",
+   "path": "/posts/wild-horse-nine.html",
+   "title": "Wild Horse Nine",
+   "route": "/film 010",
+   "type": "film",
+   "date": "2026-12-03",
+   "desc": "A premise note on Martin McDonagh’s Wild Horse Nine: CIA partners on Easter Island, political violence, and the distance between an assignment and its consequences.",
+   "tags": [
+    "film",
+    "espionage",
+    "guilt",
+    "isolation"
+   ],
+   "links": [
+    "spider-man-brand-new-day"
    ]
   },
   {

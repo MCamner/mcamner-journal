@@ -5,8 +5,72 @@
     <link>https://mcamner.github.io/mcamner-journal/</link>
     <description>Films, books, music, objects, systems, and culture by Mattias Camner.</description>
     <language>en</language>
-    <lastBuildDate>Mon, 19 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://mcamner.github.io/mcamner-journal/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Neuromancer – har verkligheten hunnit ikapp cyberpunken?</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/neuromancer.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/neuromancer.html</guid>
+      <description>Inför Neuromancer: om AI, företagsmakt och vem som får bestämma när tekniken finns överallt.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>mq-tab — Guitar Pro tabs in the browser</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/mq-tab.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/mq-tab.html</guid>
+      <description>My latest app reads and plays Guitar Pro files in the browser, with tablature, track controls and loops for practising a passage.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Wild Horse Nine</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/wild-horse-nine.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/wild-horse-nine.html</guid>
+      <description>A premise note on Martin McDonagh’s Wild Horse Nine: CIA partners on Easter Island, political violence, and the distance between an assignment and its consequences.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Positive Grid Spark NEO</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/spark-neo.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/spark-neo.html</guid>
+      <description>Positive Grid Spark NEO is a note on wireless guitar headphones with the amplifier built in — a full rig that fits around your neck, and more fun than it has any right to be.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>Rules of Deception</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/rules-of-deception.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/rules-of-deception.html</guid>
+      <description>Christopher Reich puts a surgeon inside an espionage plot where the first uncertainty is the person he thought he knew.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>a memory you can measure</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/mq-ai-memory.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/mq-ai-memory.html</guid>
+      <description>A note on giving MQ-AI, a local assistant, a memory made of approved notes, a relevance gate, and a test that shows when retrieval gets worse.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>mq-ascii</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/mq-ascii.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/mq-ascii.html</guid>
+      <description>A note on MQ-ASCII, a browser tool that turns an image into characters and shows how every cell was computed.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Tue, 03 Nov 2026 00:00:00 +0000</pubDate>
+    </item>
+    <item>
+      <title>trend lines</title>
+      <link>https://mcamner.github.io/mcamner-journal/posts/ai-trend-lines.html</link>
+      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/ai-trend-lines.html</guid>
+      <description>A note on where AI is moving: from conversation to loops, from model size to context, and from generation to verification.</description>
+      <dc:creator>Mattias Camner</dc:creator>
+      <pubDate>Wed, 28 Oct 2026 00:00:00 +0000</pubDate>
+    </item>
     <item>
       <title>The Secret of Secrets</title>
       <link>https://mcamner.github.io/mcamner-journal/posts/the-secret-of-secrets.html</link>
@@ -102,70 +166,6 @@
       <description>A note on mq-ums, governed command paths, and why a working API function is not yet a working operational system.</description>
       <dc:creator>Mattias Camner</dc:creator>
       <pubDate>Fri, 28 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>false green</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/false-green.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/false-green.html</guid>
-      <description>A note on checks that pass while the thing they were meant to protect is broken — and why a green light that measures the wrong thing is worse than no light at all.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Mon, 10 Aug 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>the local model runtime</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/ollama-runtime.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/ollama-runtime.html</guid>
-      <description>A note on the Ollama integration in mq-agent — named model profiles, a read-only command surface, and why the local model is treated as a component rather than the center of the system.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Sun, 19 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>the learn loop</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/learn-loop.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/learn-loop.html</guid>
-      <description>A note on making learning in local AI workflows deliberate, inspectable, and durable instead of accidental memory.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Excalidraw AI Proxy</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/excalidraw-ai-proxy.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/excalidraw-ai-proxy.html</guid>
-      <description>A note on building an Excalidraw AI proxy: turning a local diagram tool into a structured interface for prompts, models, and commands.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>CodeGraph</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/codegraph.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/codegraph.html</guid>
-      <description>A note on CodeGraph, local source intelligence, and why it works best as a bounded hint inside the MQ stack rather than as a replacement for verification.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Sat, 18 Jul 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Cape Fear</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/cape-fear.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/cape-fear.html</guid>
-      <description>Cape Fear is a note on the Apple TV series from Nick Antosca, with Javier Bardem, Amy Adams and Patrick Wilson turning a familiar revenge story into sustained pressure.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Red Wing Moc Toe</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/red-wing-moc-toe.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/red-wing-moc-toe.html</guid>
-      <description>Red Wing Moc Toe Boot in Briar Oil Slick leather — a reliable boot that gets better with age, where expensive branded shoes only get uglier with time.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>the map and the memory</title>
-      <link>https://mcamner.github.io/mcamner-journal/posts/map-and-memory.html</link>
-      <guid isPermaLink="true">https://mcamner.github.io/mcamner-journal/posts/map-and-memory.html</guid>
-      <description>Two memory layers for working with code and AI — CodeGraph indexes a repository into a queryable graph, and mqobsidian keeps decisions and learning records in a linked vault.</description>
-      <dc:creator>Mattias Camner</dc:creator>
-      <pubDate>Thu, 25 Jun 2026 00:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>

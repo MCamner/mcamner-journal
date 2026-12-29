@@ -7,6 +7,8 @@
 })();
 
 const routes = {
+  "/note 038": "/mcamner-journal/posts/mq-tab.html",
+  "/mq-tab": "/mcamner-journal/posts/mq-tab.html",
   "/home": "/mcamner-journal/index.html",
   "/journal": "/mcamner-journal/journal.html",
   "/films": "/mcamner-journal/films.html",
@@ -31,6 +33,8 @@ const routes = {
   "/gibson-les-paul-custom": "/mcamner-journal/posts/gibson-les-paul-custom.html",
   "/object 013": "/mcamner-journal/posts/seymour-duncan-slash-3.html",
   "/seymour-duncan-slash-3": "/mcamner-journal/posts/seymour-duncan-slash-3.html",
+  "/object 014": "/mcamner-journal/posts/spark-neo.html",
+  "/spark-neo": "/mcamner-journal/posts/spark-neo.html",
   "/contact": "mailto:mattias.camner@gmail.com",
   "/instagram": "https://www.instagram.com/mattias.camner/",
   "/linkedin": "https://www.linkedin.com/in/mattias-camner-75958022",
@@ -56,6 +60,7 @@ const routes = {
   "/the-conversation": "/mcamner-journal/posts/the-conversation.html",
   "/series 001": "/mcamner-journal/posts/slow-horses.html",
   "/series 002": "/mcamner-journal/posts/fallout.html",
+  "/series 009": "/mcamner-journal/posts/neuromancer.html",
   "/series 003": "/mcamner-journal/posts/white-lotus.html",
   "/series 004": "/mcamner-journal/posts/dope-thief.html",
   "/series 005": "/mcamner-journal/posts/spider-noir.html",
@@ -149,6 +154,12 @@ const routes = {
   "/powershell-on-macos": "/mcamner-journal/posts/powershell-on-macos.html",
   "/note 034": "/mcamner-journal/posts/skills-belong-in-the-repository.html",
   "/skills-belong-in-the-repository": "/mcamner-journal/posts/skills-belong-in-the-repository.html",
+  "/note 035": "/mcamner-journal/posts/ai-trend-lines.html",
+  "/ai-trend-lines": "/mcamner-journal/posts/ai-trend-lines.html",
+  "/note 036": "/mcamner-journal/posts/mq-ascii.html",
+  "/mq-ascii": "/mcamner-journal/posts/mq-ascii.html",
+  "/note 037": "/mcamner-journal/posts/mq-ai-memory.html",
+  "/mq-ai-memory": "/mcamner-journal/posts/mq-ai-memory.html",
   "/mqobsidian": "/mcamner-journal/posts/map-and-memory.html",
   "/series 006": "/mcamner-journal/posts/beef-s2.html",
   "/beef-s2": "/mcamner-journal/posts/beef-s2.html",
@@ -156,6 +167,8 @@ const routes = {
   "/cape-fear": "/mcamner-journal/posts/cape-fear.html",
   "/film 008": "/mcamner-journal/posts/le-samourai.html",
   "/le-samourai": "/mcamner-journal/posts/le-samourai.html",
+  "/film 010": "/mcamner-journal/posts/wild-horse-nine.html",
+  "/wild-horse-nine": "/mcamner-journal/posts/wild-horse-nine.html",
   "/film 009": "/mcamner-journal/posts/spider-man-brand-new-day.html",
   "/spider-man-brand-new-day": "/mcamner-journal/posts/spider-man-brand-new-day.html",
   "/brand-new-day": "/mcamner-journal/posts/spider-man-brand-new-day.html",
@@ -164,6 +177,8 @@ const routes = {
   "/book 010": "/mcamner-journal/posts/the-shards-book.html",
   "/the-shards-book": "/mcamner-journal/posts/the-shards-book.html",
   "/book 011": "/mcamner-journal/posts/the-secret-of-secrets.html",
+  "/book 012": "/mcamner-journal/posts/rules-of-deception.html",
+  "/rules-of-deception": "/mcamner-journal/posts/rules-of-deception.html",
   "/the-secret-of-secrets": "/mcamner-journal/posts/the-secret-of-secrets.html"
 };
 
@@ -347,7 +362,7 @@ if (signalList) {
   });
 }
 
-const voiceTriggers = document.querySelectorAll(".welcome h1, .bot span, .post-figure svg");
+const voiceTriggers = document.querySelectorAll(".welcome .voice-trigger, .bot span, .post-figure svg");
 if (voiceTriggers.length && "speechSynthesis" in window && "SpeechSynthesisUtterance" in window) {
   let lastSpokenAt = 0;
 
@@ -369,13 +384,18 @@ if (voiceTriggers.length && "speechSynthesis" in window && "SpeechSynthesisUtter
   }
 
   voiceTriggers.forEach(function(trigger) {
+    trigger.setAttribute("title", "Mattias Camner · Master of this site");
+    trigger.addEventListener("click", speakSiteOwner);
+
+    // Native buttons already handle Enter/Space. Keep the visible text in the
+    // name, since this button is also the page's h1.
+    if (trigger.tagName === "BUTTON") {
+      trigger.setAttribute("aria-label", trigger.textContent.trim() + " · say Mattias Camner, Master of this site");
+      return;
+    }
+    trigger.setAttribute("aria-label", "Say Mattias Camner, Master of this site");
     trigger.setAttribute("tabindex", "0");
     trigger.setAttribute("role", "button");
-    trigger.setAttribute("aria-label", "Say Mattias Camner, Master of this site");
-    trigger.setAttribute("title", "Mattias Camner · Master of this site");
-
-    trigger.addEventListener("mouseenter", speakSiteOwner);
-    trigger.addEventListener("click", speakSiteOwner);
     trigger.addEventListener("keydown", function(event) {
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();
@@ -470,7 +490,7 @@ if (commandBar && commandInput) {
         "entries  /note NNN /film NNN /series NNN /book NNN /music NNN /object NNN",
         "move     /random [type] /latest /next /prev /back /find <text>",
         "list     /ls [type] /show all /filter <tag> /clear /select NNN /open <id>",
-        "system   /whoami /uptime /history /mute /unmute /help",
+        "system   /whoami /uptime /history /mute /unmute /linux /help",
         "read     /tail /cat <post> /map /boot /refs <post> /since",
         "play     /ascii <nr> /tonight /quiz /fortune /lock /sound [on|off]",
         "fun      /theme [amber|green|mono|default] /operator /wave /sleep /wake",
@@ -568,7 +588,8 @@ if (commandBar && commandInput) {
           window.location.href = link.href;
           return;
         }
-        el.scrollIntoView({ behavior: "smooth", block: "center" });
+        const reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        el.scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "center" });
         el.classList.add("is-active");
         resetPrompt("opened " + arg);
         return;
@@ -734,7 +755,7 @@ if (commandBar && commandInput) {
   const VERBS = [
     "/help", "/ls", "/find ", "/random", "/latest", "/next", "/prev", "/back",
     "/show all", "/filter ", "/clear", "/select ", "/open ",
-    "/whoami", "/uptime", "/history", "/mute", "/unmute",
+    "/whoami", "/uptime", "/history", "/mute", "/unmute", "/linux",
     "/theme ", "/theme amber", "/theme green", "/theme mono", "/theme default",
     "/operator", "/wave", "/sleep", "/wake",
     "/tail", "/cat ", "/map", "/boot",
@@ -751,9 +772,11 @@ if (commandBar && commandInput) {
 
   commandInput.addEventListener("keydown", function (event) {
     if (event.key === "Tab") {
+      // Shift+Tab always leaves the field; plain Tab only completes when there
+      // is something to complete, otherwise focus moves on as normal.
+      if (event.shiftKey) return;
       const value = commandInput.value.trim().toLowerCase();
       if (!value.startsWith("/")) return;
-      event.preventDefault();
 
       if (!tabMatches.length || tabMatches[tabIndex] !== value) {
         tabMatches = completionPool().filter(function (candidate) {
@@ -766,6 +789,7 @@ if (commandBar && commandInput) {
         printOut("no completion for " + value);
         return;
       }
+      event.preventDefault();
 
       tabIndex = (tabIndex + 1) % tabMatches.length;
       commandInput.value = tabMatches[tabIndex];
@@ -1117,6 +1141,9 @@ if (commandBar && commandInput) {
     if (line) line.classList.add(tier);
     if (time) time.textContent = formatAge(days);
     node.title = name + " · " + node.dataset.count + " · latest: " + node.dataset.latest;
+    // The core readout is visual only (aria-hidden); give focus the same facts.
+    node.setAttribute("aria-label", name + ", " + node.dataset.count + " entries, updated " +
+      formatAge(days) + ", latest: " + node.dataset.latest);
 
     return { node: node, name: name, days: days, tier: tier, line: line };
   });
@@ -1370,7 +1397,7 @@ function funOnUnknown() {
   var bar = document.getElementById("commandBar");
   if (input && bar) {
     var hints = ["/help", "/tail", "/ascii 012", "/tonight", "/theme amber", "/cat stalker",
-      "/quiz", "/operator", "/map", "/refs stalker", "/random film", "/fortune", "/boot"];
+      "/quiz", "/operator", "/map", "/refs stalker", "/random film", "/fortune", "/boot", "/linux"];
     var hintAt = 0;
     var quietUntil = 0;
     bar.addEventListener("submit", function () { quietUntil = Date.now() + 9000; });
@@ -1650,6 +1677,13 @@ function readerCommand(command) {
   if (command === "/map") {
     setTimeout(runMap, 0);
     return "reading signal map …";
+  }
+  if (command === "/linux") {
+    // Opened synchronously inside the Enter handler, or browsers treat the
+    // new tab as a popup. Same origin, so the stored theme carries over.
+    var url = location.origin + "/mcamner-linux/";
+    var tab = window.open(url, "_blank");
+    return tab ? "linux: booting in a new tab." : "linux: the tab was blocked. open " + url;
   }
   if (command === "/boot" || command === "/reboot") {
     setTimeout(runBoot, 0);
