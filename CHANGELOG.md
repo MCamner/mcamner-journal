@@ -8,6 +8,8 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
+- The MIT license covers the code only. The journal's writing is all rights
+  reserved, and the archive images belong to their respective owners
 - `docs/knowledge/design-language.md` matches the CSS again: blue gradient
   background (not `#0d0d0d`), `--white #f7f3ed`, `--muted #9f9789`, and the
   `.terminal` wrapper width

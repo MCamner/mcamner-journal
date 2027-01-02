@@ -199,4 +199,8 @@ to exclude sensitive files.
 
 ## License
 
-MIT
+- **Code** (scripts, tools, styles and page markup): [MIT](LICENSE).
+- **Writing** (the text of the entries and pages): © 2026 Mattias Camner, all
+  rights reserved.
+- **Images in `docs/assets/archive/`**: visual references. Rights belong to
+  their respective owners, and no license to them is granted.

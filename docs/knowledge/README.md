@@ -173,4 +173,5 @@ Infrastructure / Platform Architect
 
 ## License
 
-MIT
+The code is MIT. The writing, including these notes, is © 2026 Mattias Camner,
+all rights reserved. See [LICENSE](../../LICENSE).
