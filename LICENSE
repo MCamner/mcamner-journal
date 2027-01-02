@@ -1,3 +1,17 @@
+This license covers the code in this repository: scripts, tools, styles and
+page markup.
+
+It does not cover:
+
+- The journal's writing: the text of the entries and pages, wherever it
+  appears in this repository, including docs/posts/, docs/knowledge/,
+  docs/journal-text.json, docs/entries.json and docs/feed.xml.
+  Copyright (c) 2026 Mattias Camner. All rights reserved.
+- The images in docs/assets/archive/. They are visual references, and rights
+  to them belong to their respective owners. No license to them is granted.
+
+--------------------------------------------------------------------------------
+
 MIT License
 
 Copyright (c) 2026 Mattias Camner
